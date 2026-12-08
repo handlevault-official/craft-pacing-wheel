@@ -1,5 +1,7 @@
 # HandleVault · Craft Pacing Wheel (10 Dials)
 
+![HandleVault · Craft Pacing Wheel](./assets/craft-wheel-banner.svg)
+
 Interactive double-wheel pacing and milestone planner for craft projects, stitch/build sprints, finishing/curing windows, and gift or batch deadlines. Local-first, zero-dependency browser UI with an Express static server for Node.js hosting.
 
 ## Features
